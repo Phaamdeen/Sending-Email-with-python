@@ -26,7 +26,7 @@ An email message is created using EmailMessage.
 The script connects securely to Gmail’s SMTP server using SSL.
 The email is sent to the recipient.
 
-Usage
+ # Usage
 
 Clone the repository
 Create an HTML file inside the templates folder
