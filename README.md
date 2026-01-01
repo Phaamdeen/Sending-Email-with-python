@@ -18,6 +18,23 @@ email.message.EmailMessage – for constructing the email
 string.Template – for HTML templating
 pathlib – for reading template files
 
+# How It Works
+
+The HTML email template is loaded from the templates/index.html file.
+Dynamic values (such as the recipient’s name) are injected into the template.
+An email message is created using EmailMessage.
+The script connects securely to Gmail’s SMTP server using SSL.
+The email is sent to the recipient.
+
+Usage
+
+Clone the repository
+Create an HTML file inside the templates folder
+Update the sender email and recipient email
+Generate a Gmail App Password
+Run the script: python main.py
+If successful, you’ll see: All good boss
+
 # Example Use Cases
 
 Automated notifications
